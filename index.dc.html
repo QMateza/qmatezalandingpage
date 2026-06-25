@@ -1,0 +1,406 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="./support.js"></script>
+  </head>
+  <body>
+    <x-dc>
+      <helmet>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&family=Hanken+Grotesk:wght@400;500&family=Spline+Sans+Mono:wght@400;500&display=swap"
+          rel="stylesheet"
+        />
+        <link rel="stylesheet" href="./styles.css" />
+      </helmet>
+      <nav class="nav" data-screen-label="Nav">
+        <div class="wrap nav-in">
+          <a class="logo" href="#top" aria-label="Qunda Mateza home"
+            ><span class="logo-tile"
+              ><b>QM</b><span class="logo-dot"></span></span
+            ><span class="logo-words"><b>Qunda</b><i>Mateza</i></span></a
+          >
+          <div class="navlinks">
+            <a class="navlink" data-navlink="work" href="#work">Work</a
+            ><a class="navlink" data-navlink="services" href="#services"
+              >Services</a
+            ><a class="navlink" data-navlink="how-it-works" href="#how-it-works"
+              >How it works</a
+            ><a class="navlink" data-navlink="contact" href="#contact"
+              >Contact</a
+            >
+          </div>
+          <div class="nav-right">
+            <a
+              class="btn btn-wa btn-wa-sm"
+              href="https://wa.me/27XXXXXXXXXX?text=Hi%20Qunda%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20chat%20about%20my%20business."
+              aria-label="Message Qunda Mateza on WhatsApp"
+              ><svg
+                viewBox="0 0 24 24"
+                width="16"
+                height="16"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.7.8-.9 1-.2.2-.3.2-.6.1-1.5-.7-2.5-1.3-3.5-3-.3-.5.3-.4.8-1.4.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"
+                ></path>
+                <path
+                  d="M12 2a10 10 0 00-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1012 2zm0 18.3c-1.5 0-3-.4-4.3-1.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.3 8.3 0 1112 20.3z"
+                ></path></svg
+              >Message me</a
+            ><button
+              class="hamb"
+              onClick="{{ toggle }}"
+              aria-label="Toggle menu"
+            >
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+        <div class="navdrop {{ menuStateClass }}">
+          <a href="#work" onClick="{{ close }}">Work</a
+          ><a href="#services" onClick="{{ close }}">Services</a
+          ><a href="#how-it-works" onClick="{{ close }}">How it works</a
+          ><a href="#contact" onClick="{{ close }}">Contact</a>
+        </div>
+      </nav>
+      <section class="hero sec" id="top" data-screen-label="Hero">
+        <div class="wrap hero-in">
+          <div>
+            <p class="eyebrow">JOHANNESBURG → SOUTH AFRICA</p>
+            <h1>
+              Your business<br />should work for you<br /><span class="am"
+                >around the clock.</span
+              >
+            </h1>
+            <p class="lead">
+              I build modern websites and set up smart tools that answer
+              enquiries, book appointments, and chase invoices — so you can
+              focus on the work you're actually good at.
+            </p>
+            <div class="cta-row">
+              <a
+                class="btn btn-wa"
+                href="https://wa.me/27XXXXXXXXXX?text=Hi%20Qunda%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20chat%20about%20my%20business."
+                aria-label="Message Qunda Mateza on WhatsApp"
+                ><svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.7.8-.9 1-.2.2-.3.2-.6.1-1.5-.7-2.5-1.3-3.5-3-.3-.5.3-.4.8-1.4.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"
+                  ></path>
+                  <path
+                    d="M12 2a10 10 0 00-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1012 2zm0 18.3c-1.5 0-3-.4-4.3-1.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.3 8.3 0 1112 20.3z"
+                  ></path></svg
+                >Message me on WhatsApp</a
+              ><a class="btn btn-ghost" href="#work">See my work</a>
+            </div>
+          </div>
+          <div class="portrait">
+            <span
+              ><picture>
+                <source sizes="(min-width: 768)" srcset="" type="image/" />
+                <source sizes="(min-width: 500px)" srcset="" type="image/" />
+                <source sizes="(min-width: 200px)" srcset="" type="image/" />
+                <img
+                  src="assets/img/rodrigo-ulloa-tdc30WLcKJY-unsplash.jpg"
+                  alt=""
+                /> </picture
+            ></span>
+          </div>
+        </div>
+      </section>
+      <section
+        class="process sec"
+        id="how-it-works"
+        data-screen-label="How it works"
+      >
+        <div class="wrap">
+          <p class="eyebrow">HOW IT WORKS</p>
+          <h2 class="h-sec">From invisible to unstoppable — in three steps.</h2>
+          <div class="steps">
+            <div class="step rule">
+              <div class="step-num">1</div>
+              <h3>Get found online</h3>
+              <p>
+                A clean, fast website that works on every phone. Customers can
+                find you, understand what you do, and reach you — before they
+                move on to someone else.
+              </p>
+            </div>
+            <div class="step rule">
+              <div class="step-num">2</div>
+              <h3>Stop losing leads</h3>
+              <p>
+                Automated WhatsApp replies, a booking link, and an enquiry form
+                that actually converts. No more missed messages while you're on
+                the job.
+              </p>
+            </div>
+            <div class="step">
+              <div class="step-num">3</div>
+              <h3>Run while you sleep</h3>
+              <p>
+                A smart assistant that handles routine questions, sends invoice
+                reminders, and qualifies leads 24/7 — in plain language your
+                customers understand.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="services sec" id="services" data-screen-label="Services">
+        <div class="wrap">
+          <p class="eyebrow">SERVICES</p>
+          <h2 class="h-sec">Pick what your business needs right now.</h2>
+          <div class="svc-grid">
+            <div class="card">
+              <h3>Starter website</h3>
+              <p class="price">from R6 000</p>
+              <p class="card-desc">
+                A professional, mobile-ready website that tells your story and
+                gets customers to contact you.
+              </p>
+              <ul class="incl">
+                <li>Up to 5 pages</li>
+                <li>Contact form</li>
+                <li>Google Maps embed</li>
+                <li>WhatsApp button</li>
+                <li>Mobile-optimised</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Business website</h3>
+              <p class="price">from R15 000</p>
+              <p class="card-desc">
+                A full business site with SEO foundations, a blog, and the tools
+                customers expect from a credible local business.
+              </p>
+              <ul class="incl">
+                <li>Up to 10 pages</li>
+                <li>On-page SEO</li>
+                <li>Blog / news section</li>
+                <li>Google Business Profile setup</li>
+                <li>Analytics</li>
+              </ul>
+            </div>
+            <div class="card featured">
+              <span class="badge">MOST POPULAR</span>
+              <h3>Website + smart automation</h3>
+              <p class="price">from R25 000</p>
+              <p class="card-desc">
+                A complete online system — your website, plus AI-powered tools
+                that handle the admin so you don't have to.
+              </p>
+              <ul class="incl">
+                <li>Everything in Business website</li>
+                <li>WhatsApp automation</li>
+                <li>Appointment booking</li>
+                <li>Invoice reminders</li>
+                <li>Lead qualification</li>
+                <li>Monthly care retainer</li>
+              </ul>
+            </div>
+          </div>
+          <p class="svc-note">
+            All prices exclude VAT. Monthly care and retainer options available
+            from R500/mo. Message me to discuss your specific needs.
+          </p>
+        </div>
+      </section>
+      <section class="work sec" id="work" data-screen-label="Recent work">
+        <div class="wrap">
+          <p class="eyebrow">RECENT WORK</p>
+          <h2 class="h-sec">Sites I've built for real businesses.</h2>
+          <div class="work-grid">
+            <div class="work-card">
+              <div class="thumb"><span>[ Screenshot ]</span></div>
+              <div class="work-body">
+                <h3>Eagle Finance</h3>
+                <p class="work-type">Finance</p>
+                <p class="work-out">Loan applications fully online.</p>
+                <a class="work-link" href="#contact">View project →</a>
+              </div>
+            </div>
+            <div class="work-card">
+              <div class="thumb"><span>[ Screenshot ]</span></div>
+              <div class="work-body">
+                <h3>DJ portfolio</h3>
+                <p class="work-type">Entertainment</p>
+                <p class="work-out">Spotify embed, booking enquiries.</p>
+                <a class="work-link" href="#contact">View project →</a>
+              </div>
+            </div>
+            <div class="work-card">
+              <div class="thumb"><span>[ Screenshot ]</span></div>
+              <div class="work-body">
+                <h3>[Client name]</h3>
+                <p class="work-type">[Industry]</p>
+                <p class="work-out">[Outcome placeholder].</p>
+                <a class="work-link" href="#contact">View project →</a>
+              </div>
+            </div>
+          </div>
+          <div class="center">
+            <a class="btn btn-ghost" href="#contact" style="padding: 12px 28px"
+              >See all projects</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="testi sec" data-screen-label="Testimonials">
+        <div class="wrap">
+          <p class="eyebrow">WHAT CLIENTS SAY</p>
+          <h2 class="h-sec">Don't take my word for it.</h2>
+          <div class="testi-grid">
+            <div class="card">
+              <p class="quote">
+                Qunda built our site in two weeks and didn't make us feel stupid
+                once. Now customers find us on Google and book directly from the
+                website.
+              </p>
+              <div class="attrib">
+                <span class="avatar">AB</span
+                ><span
+                  ><b>[Client name]</b
+                  ><small>[Business type, city]</small></span
+                >
+              </div>
+            </div>
+            <div class="card">
+              <p class="quote">
+                The WhatsApp automation handles about 30 enquiries a week for
+                us. I didn't know anything like that was possible for a small
+                business like ours.
+              </p>
+              <div class="attrib">
+                <span class="avatar">CD</span
+                ><span
+                  ><b>[Client name]</b
+                  ><small>[Business type, city]</small></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="cta" id="contact" data-screen-label="Get started">
+        <div class="wrap">
+          <p class="eyebrow">GET STARTED TODAY</p>
+          <h2>
+            No tech knowledge needed.<br />Just tell me about your business.
+          </h2>
+          <p class="lead">
+            I'll reply on WhatsApp within a few hours. We'll talk through what
+            you need, what it'll cost, and whether it makes sense for your
+            business — no pressure.
+          </p>
+          <div class="cta-row">
+            <a
+              class="btn btn-wa"
+              style="font-size: 16px; padding: 14px 28px"
+              href="https://wa.me/27XXXXXXXXXX?text=Hi%20Qunda%2C%20I%20found%20your%20website%20and%20I%27d%20like%20to%20chat%20about%20my%20business."
+              aria-label="Message Qunda Mateza on WhatsApp"
+              ><svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.2-.2.3-.7.8-.9 1-.2.2-.3.2-.6.1-1.5-.7-2.5-1.3-3.5-3-.3-.5.3-.4.8-1.4.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"
+                ></path>
+                <path
+                  d="M12 2a10 10 0 00-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1012 2zm0 18.3c-1.5 0-3-.4-4.3-1.2l-.3-.2-2.9.8.8-2.8-.2-.3A8.3 8.3 0 1112 20.3z"
+                ></path></svg
+              >Message me on WhatsApp</a
+            ><a
+              class="btn btn-ghost"
+              style="border-color: rgba(255, 255, 255, 0.3); padding: 14px 28px"
+              href="mailto:hello@qundamateza.co.za"
+              >Or send an email</a
+            >
+          </div>
+          <p class="cta-foot">
+            +27 [your number] · hello@qundamateza.co.za · Joburg, South Africa
+          </p>
+        </div>
+      </section>
+      <footer class="footer" data-screen-label="Footer">
+        <div class="wrap">
+          <div class="foot-grid">
+            <div>
+              <a class="logo logo-lg" href="#top" aria-label="Qunda Mateza home"
+                ><span class="logo-tile"
+                  ><b>QM</b><span class="logo-dot"></span></span
+                ><span class="logo-words"><b>Qunda</b><i>Mateza</i></span></a
+              >
+              <p class="foot-desc">WEB DEVELOPER & AI AUTOMATION</p>
+              <p class="foot-tag">Built local. Built to last.</p>
+            </div>
+            <div>
+              <p class="foot-label">Pages</p>
+              <a class="foot-link" href="#work">Work</a
+              ><a class="foot-link" href="#services">Services</a
+              ><a class="foot-link" href="#how-it-works">How it works</a
+              ><a class="foot-link" href="#contact">Contact</a>
+            </div>
+            <div>
+              <p class="foot-label">Get in touch</p>
+              <p class="foot-info">+27 [your number]</p>
+              <p class="foot-info">hello@qundamateza.co.za</p>
+              <p class="foot-info">Johannesburg, South Africa</p>
+            </div>
+          </div>
+          <hr class="foot-div" />
+          <div class="foot-bottom">
+            <span class="foot-copy"
+              >© 2026 Qunda Mateza. All rights reserved.</span
+            ><span class="foot-built">Built with HTML, CSS & a bit of AI.</span>
+          </div>
+        </div>
+      </footer>
+    </x-dc>
+    <script type="text/x-dc" data-dc-script>
+      class Component extends DCLogic {
+        state = { menuOpen: false };
+        toggle = () => this.setState(s => ({ menuOpen: !s.menuOpen }));
+        close = () => this.setState({ menuOpen: false });
+        componentDidMount() {
+          const links = [...document.querySelectorAll('[data-navlink]')];
+          const map = {};
+          links.forEach(l => { map[l.getAttribute('data-navlink')] = l; });
+          const obs = new IntersectionObserver(es => {
+            es.forEach(e => {
+              if (e.isIntersecting) {
+                links.forEach(l => l.classList.remove('active'));
+                const a = map[e.target.id];
+                if (a) a.classList.add('active');
+              }
+            });
+          }, { rootMargin: '-45% 0px -50% 0px' });
+          ['how-it-works', 'services', 'work', 'contact'].forEach(id => {
+            const s = document.getElementById(id);
+            if (s) obs.observe(s);
+          });
+        }
+        renderVals() {
+          return {
+            menuStateClass: this.state.menuOpen ? 'open' : '',
+            toggle: this.toggle,
+            close: this.close
+          };
+        }
+      }
+    </script>
+  </body>
+</html>
