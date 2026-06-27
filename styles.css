@@ -55,9 +55,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 .nav{position:fixed;top:0;left:0;right:0;width:100%;z-index:100;background:rgba(14,24,36,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
 .nav-in{height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo-tile{position:relative;width:40px;height:40px;border-radius:16px;background:var(--surface-hi);border:1px solid var(--border-md);display:flex;align-items:center;justify-content:center;flex:none}
-.logo-tile b{font-family:var(--font-display);font-weight:600;font-size:11px;letter-spacing:.02em;color:var(--ink)}
-.logo-dot{position:absolute;top:-2px;right:-2px;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 6px rgba(233,162,59,.6)}
+.logo-tile{width:40px;height:40px;border-radius:16px;flex:none;display:block;overflow:hidden}
 .logo-words{font-size:16px;color:var(--ink);display:flex;gap:4px}
 .lw-b{font-family:var(--font-display);font-weight:600}
 .lw-r{font-family:var(--font-display);font-weight:400;color:var(--ink-70)}
@@ -208,7 +206,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offse
 /* === FOOTER === */
 .footer{background:var(--surface);padding:56px 0 36px;border-top:1px solid var(--border)}
 .foot-grid{display:grid;grid-template-columns:1fr;gap:40px}
-.logo-lg .logo-tile{width:44px;height:44px}
+.logo-lg .logo-tile{width:44px;height:44px;border-radius:18px}
 .logo-lg .logo-words{font-size:17px}
 .foot-desc{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;color:var(--accent);margin:10px 0 0;text-transform:uppercase}
 .foot-tag{font-size:14px;color:var(--ink-45);margin:12px 0 0}
